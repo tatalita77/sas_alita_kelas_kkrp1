@@ -1,0 +1,1 @@
+ALTER TABLE tbl_guru ADD PRIMARY KEY (id_guru);
